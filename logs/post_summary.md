@@ -4,6 +4,12 @@
 
 <!-- entries -->
 
+## 2026-12-20 01:30 JST — ❌ 失敗
+
+- 参照元: Google Sheets
+- 原因: Google Sheets APIエラー: APIError: [503]: The service is currently unavailable.
+- 対処: サービスアカウントにシートの編集権限があるか、シートIDが正しいかを確認してください
+
 ## 2026-12-19 19:24 JST — ⏭ この時間帯の投稿なし
 
 - 参照元: Google Sheets
